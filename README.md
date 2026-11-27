@@ -1,3 +1,9 @@
+
+
+### AI Generated Tutorial
+#### I made this with Gemini 4 Hydrogen
+"Create an Understanding Functional Programming tutorial, based on the Clojure language. It should be a series of lessons that teach someone with existing programming knowledge about the Clojure language syntax as well as fundamentals of functional programming. Maybe the course can be a git repository, with a markdown for each lesson and some guidelines.""
+
 # Understanding Functional Programming (with Clojure)
 
 A hands-on, concept-first course for programmers who already know at least one imperative or object-oriented language (Python, JavaScript/TypeScript, Java, Go, C#, etc.) and want to **think functionally**—using Clojure as the vehicle.
