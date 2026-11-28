@@ -71,7 +71,7 @@ Starter exercise files live in `src/ufp/`, unit tests in `test/ufp/`, and refere
 
 ```bash
 # Run all tests against your implementations in src/ufp/
-clj -M:test
+clj -M:test-all
 
 # Run a single lesson's tests from the REPL
 clj -M:test -e "(require 'ufp.lesson01-test) (clojure.test/run-tests 'ufp.lesson01-test)"

@@ -1,8 +1,9 @@
 {:paths ["src"]
  :deps {org.clojure/clojure {:mvn/version "1.12.0"}}
  :aliases
- {:test {:extra-paths ["test"]
-         :main-opts ["-e"
+ {:test {:extra-paths ["test"]}
+  :test-all {:extra-paths ["test"]
+             :main-opts ["-e"
                      "(do (require '[clojure.test :as t] 'ufp.lesson01-test 'ufp.lesson02-test 'ufp.lesson03-test 'ufp.lesson04-test 'ufp.lesson05-test 'ufp.lesson06-test 'ufp.lesson07-test 'ufp.lesson08-test) (let [res (t/run-all-tests #\"ufp\\..*-test\")] (when (or (pos? (:fail res)) (pos? (:error res))) (System/exit 1))))"]}
   :solutions-test {:replace-paths ["solutions" "test"]
                    :main-opts ["-e"
