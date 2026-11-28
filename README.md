@@ -39,8 +39,12 @@ Clojure runs on the JVM (Java 17+ recommended):
 
 - **macOS (Homebrew):**
   ```bash
-  brew install openjdk@21
+  brew install openjdk
   brew install clojure/tools/clojure
+  ```
+  You probably need to symlink this jdk to the MacOS java install... something like
+  ```
+  sudo ln -sfn /opt/homebrew/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
   ```
 - **Linux / Windows (WSL2):** Follow the official [Clojure Getting Started](https://clojure.org/guides/install_clojure) guide.
 - **Lightweight alternative:** [Babashka](https://babashka.org/) (`bb`) starts in milliseconds and can run almost all pure Clojure snippets in lessons 01–05 and 08.
